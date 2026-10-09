@@ -51,6 +51,8 @@ if __name__ == "__main__":
 
 ## Documentation
 
+Repository contributors can use the [project agent skill](docs/agent-skills/codex-bot/SKILL.md). To install the versioned library skill in a consuming project, see the [agent skill guide](docs/en_EN/guide/agent-skills.md).
+
 Full documentation with architecture diagrams, API reference, and guides:
 
 **[https://codexdlc.github.io/codex-bot/](https://codexdlc.github.io/codex-bot/)**

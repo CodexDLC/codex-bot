@@ -11,7 +11,7 @@ continue to work without changes when FSM support is added.
 from codex_platform.streams import StreamRouter
 
 
-class BotStreamRouter(StreamRouter):  # type: ignore
+class BotStreamRouter(StreamRouter):
     """
     Stream event router for codex_bot features.
 

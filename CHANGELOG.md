@@ -5,6 +5,38 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+## [0.4.0] - 2026-10-09
+
+### Added
+
+- Versioned agent skill for projects using `codex-bot`, with an offline install, update, status, and delete command.
+- Maintained project skill and English/Russian consumer installation guides.
+
+### Changed
+
+- Moved maintained repository guidance to `docs/agent-skills/` and stopped tracking local Claude configuration and generated navigation artifacts.
+- Restricted source distributions to release files and excluded local caches, virtual environments, and generated graph output from Git tracking.
+- Updated the locked `codex-core` dependency from 0.4.0 to 0.5.0.
+- Raised the `aiohttp` and `pydantic-settings` minimum versions, aligned generated project dependencies, and refreshed vulnerable locked runtime, development, and documentation dependencies.
+
+### Fixed
+
+- Aligned the package's `__license__` attribute with its Apache-2.0 license and removed obsolete stream type-checker suppressions.
+- Kept Telegram feature discovery usable without the optional Redis dependencies by loading stream integrations only when Redis handlers are registered.
+
+## [0.3.1] - 2026-05-21
+
+### Changed
+
+- Updated stream router and dispatcher integration for `codex-platform` 0.5.2.
+- Raised the development `pygments` floor to 2.20.0.
+
+### Fixed
+
+- Added recovery of stale pending Redis stream messages so unacknowledged events can be processed again.
+
 ## [0.3.0] - 2026-04-23
 
 ### Changed

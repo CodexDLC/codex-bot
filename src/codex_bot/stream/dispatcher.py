@@ -12,7 +12,7 @@ from codex_platform.streams import (
 )
 
 
-class BotStreamDispatcher(StreamDispatcher):  # type: ignore
+class BotStreamDispatcher(StreamDispatcher):
     """
     Stream dispatcher for codex_bot with DI container injection.
 

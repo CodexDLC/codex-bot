@@ -15,7 +15,7 @@ except importlib.metadata.PackageNotFoundError:
     __version__ = "unknown"
 
 __author__ = "Codex Team"
-__license__ = "MIT"
+__license__ = "Apache-2.0"
 
 from codex_bot.base.base_orchestrator import BaseBotOrchestrator, PayloadT
 from codex_bot.director.director import Director

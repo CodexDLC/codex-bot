@@ -50,6 +50,7 @@ nav:
   - Guide (EN):
       - Overview: en_EN/README.md
       - Getting Started: en_EN/guide/getting_started.md
+      - Agent Skill: en_EN/guide/agent-skills.md
       - Architecture: en_EN/architecture/README.md
       - Roadmap: en_EN/roadmap.md
       - CLI Engine: en_EN/architecture/cli/README.md
@@ -74,6 +75,7 @@ nav:
   - Руководство (RU):
       - Обзор: ru_RU/README.md
       - Начало работы: ru_RU/guide/getting_started.md
+      - Навык агента: ru_RU/guide/agent-skills.md
       - Обзор архитектуры: ru_RU/architecture/README.md
       - Роадмап: ru_RU/roadmap.md
       - Движок CLI: ru_RU/architecture/cli/README.md

@@ -23,9 +23,9 @@ classifiers = [
 ]
 dependencies = [
     "aiogram>=3.27.0,<4.0",
-    "aiohttp>=3.13.4",
+    "aiohttp>=3.14.3",
     "pydantic>=2.0,<3.0",
-    "pydantic-settings>=2.0",
+    "pydantic-settings>=2.14.2",
     "jinja2>=3.1.0",
     "python-dotenv>=1.0.0",
     "questionary>=2.0.0",
@@ -84,6 +84,22 @@ source = "vcs"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/codex_bot"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src",
+    "/tests",
+    "/docs",
+    "/tools",
+    "/pyproject.toml",
+    "/uv.lock",
+    "/README.md",
+    "/CHANGELOG.md",
+    "/LICENSE",
+    "/NOTICE",
+    "/mkdocs.yml",
+    "/.python-version",
+]
 
 [tool.ruff]
 target-version = "py312"

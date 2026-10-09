@@ -6,16 +6,19 @@ Strictly follows the convention:
 - Redis features:    features.redis.{name}.feature_setting
 """
 
+from __future__ import annotations
+
 import importlib
 import logging
 from types import ModuleType
-from typing import Any, Literal
+from typing import TYPE_CHECKING, Any, Literal
 
 from aiogram import Router
-from codex_platform.streams import StreamRouter
 
 from ...fsm.garbage_collector import GarbageStateRegistry
-from ...stream.dispatcher import BotStreamDispatcher
+
+if TYPE_CHECKING:
+    from ...stream.dispatcher import BotStreamDispatcher
 
 log = logging.getLogger(__name__)
 
@@ -234,6 +237,8 @@ class FeatureDiscoveryService:
         """Connects RedisRouter to the dispatcher."""
         if not self._redis_dispatcher:
             return
+
+        from codex_platform.streams import StreamRouter
 
         path = f"{self._prefix}.redis.{name}.handlers"
         try:

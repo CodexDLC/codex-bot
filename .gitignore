@@ -7,6 +7,7 @@ __pycache__/
 env/
 venv/
 .venv/
+.venv-*/
 ENV/
 
 # --- Build & Distribution ---
@@ -49,6 +50,7 @@ docs/_build/
 .mypy_cache/
 .ruff_cache/
 .uv-cache/
+.uv-cache-*/
 .dmypy.json
 dmypy.json
 .pyre/
@@ -72,3 +74,7 @@ sandbox/
 # Agent instructions (local-only, points to local knowledge graph)
 AGENTS.md
 CLAUDE.md
+
+# Generated local navigation artifacts
+/graphify-out/
+/project_structure.txt
