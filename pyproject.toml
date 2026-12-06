@@ -44,7 +44,7 @@ cli = [
 ]
 redis = [
     "redis>=5.0,<6.0",
-    "codex-platform",
+    "codex-platform>=0.1.0,<1.0.0",
 ]
 arq = ["arq>=0.25"]
 i18n = ["aiogram-i18n[runtime]>=1.5,<2.0"]

@@ -11,7 +11,10 @@ requires-python = ">=3.12"
 dependencies = [
     "aiogram>=3.27.0,<4.0",
     "pydantic-settings>=2.14.2",
-    "codex-bot",
+    "codex-bot>=0.2.1,<1.0.0",
+    {% if use_redis %}
+    "codex-platform>=0.1.0,<1.0.0",
+    {% endif %}
     {% if use_loguru %}
     "loguru>=0.7.0",
     {% endif %}
