@@ -2782,13 +2782,20 @@
 <p>The format is based on <a href="https://keepachangelog.com/en/1.1.0/">Keep a Changelog</a>,
 and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semantic Versioning</a>.</p>
 <h2 id="unreleased">[Unreleased]</h2>
+<h2 id="041-2026-12-06">[0.4.1] - 2026-12-06</h2>
+<h3 id="changed">Changed</h3>
+<ul>
+<li>Bounded the optional <code>codex-platform</code> dependency to <code>&gt;=0.1.0,&lt;1.0.0</code>, matching the Redis APIs it uses.</li>
+<li>Bounded generated projects to <code>codex-bot&gt;=0.2.1,&lt;1.0.0</code> and, when Redis is enabled, <code>codex-platform&gt;=0.1.0,&lt;1.0.0</code>.</li>
+<li>Updated the locked Certifi, Filelock, and Virtualenv releases to versions that pass the existing vulnerability audit.</li>
+</ul>
 <h2 id="040-2026-10-09">[0.4.0] - 2026-10-09</h2>
 <h3 id="added">Added</h3>
 <ul>
 <li>Versioned agent skill for projects using <code>codex-bot</code>, with an offline install, update, status, and delete command.</li>
 <li>Maintained project skill and English/Russian consumer installation guides.</li>
 </ul>
-<h3 id="changed">Changed</h3>
+<h3 id="changed_1">Changed</h3>
 <ul>
 <li>Moved maintained repository guidance to <code>docs/agent-skills/</code> and stopped tracking local Claude configuration and generated navigation artifacts.</li>
 <li>Restricted source distributions to release files and excluded local caches, virtual environments, and generated graph output from Git tracking.</li>
@@ -2801,7 +2808,7 @@ and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semant
 <li>Kept Telegram feature discovery usable without the optional Redis dependencies by loading stream integrations only when Redis handlers are registered.</li>
 </ul>
 <h2 id="031-2026-05-21">[0.3.1] - 2026-05-21</h2>
-<h3 id="changed_1">Changed</h3>
+<h3 id="changed_2">Changed</h3>
 <ul>
 <li>Updated stream router and dispatcher integration for <code>codex-platform</code> 0.5.2.</li>
 <li>Raised the development <code>pygments</code> floor to 2.20.0.</li>
@@ -2811,7 +2818,7 @@ and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semant
 <li>Added recovery of stale pending Redis stream messages so unacknowledged events can be processed again.</li>
 </ul>
 <h2 id="030-2026-04-23">[0.3.0] - 2026-04-23</h2>
-<h3 id="changed_2">Changed</h3>
+<h3 id="changed_3">Changed</h3>
 <ul>
 <li><strong>Aiogram Stack</strong>: Raised the core <code>aiogram</code> dependency contract to <code>&gt;=3.27.0,&lt;4.0</code> and the optional i18n extra to <code>aiogram-i18n[runtime]&gt;=1.5,&lt;2.0</code>.</li>
 <li><strong>Project Templates</strong>: Updated generated project dependencies to use the same modern aiogram and aiogram-i18n ranges.</li>
