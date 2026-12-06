@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-06
+
+### Changed
+
+- Bounded the optional `codex-platform` dependency to `>=0.1.0,<1.0.0`, matching the Redis APIs it uses.
+- Bounded generated projects to `codex-bot>=0.2.1,<1.0.0` and, when Redis is enabled, `codex-platform>=0.1.0,<1.0.0`.
+
 ## [0.4.0] - 2026-10-09
 
 ### Added
